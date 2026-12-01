@@ -28,10 +28,13 @@ build-backend = "uv_build"
 dev = [
     "pdoc>=16.0.0",
     "pre-commit>=4.7.0",
-    "pyrefly>=1.4.1",
-    "pytest>=9.2.0",
-    "ruff>=0.17.4",
+    "pyrefly==1.4.1",
+    "pytest==9.2.0",
+    "ruff==0.17.6",
 ]
+
+[tool.ruff]
+exclude = ["src/arma3_offline_map_lib/vendored/msgspec_geojson.py"]
 
 [tool.ruff.lint]
 future-annotations = true
@@ -61,6 +64,7 @@ convention = "google"
 
 [tool.pyrefly]
 project-includes = ["**/*.py*"]
+project-excludes = ["src/arma3_offline_map_lib/vendored/msgspec_geojson.py"]
 preset = "strict"
 
 [tool.uv]
