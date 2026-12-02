@@ -1,6 +1,6 @@
 [project]
 name = "arma3-offline-map-lib"
-version = "0.14.0"
+version = "0.15.0"
 description = "Code shared between Arma 3 mapping projects."
 readme = "README.md"
 authors = [
@@ -28,7 +28,7 @@ build-backend = "uv_build"
 dev = [
     "pdoc>=16.0.0",
     "pre-commit>=4.7.0",
-    "pyrefly==1.4.1",
+    "pyrefly==1.5.0",
     "pytest==9.2.0",
     "ruff==0.17.6",
 ]

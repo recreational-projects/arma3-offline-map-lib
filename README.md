@@ -10,13 +10,13 @@ Code shared between `recreational-projects` Arma 3 mapping projects.
 From GitHub, specifying a version, e.g:
 
 ```shell
-uv add git+https://github.com/recreational-projects/arma3-offline-map-lib --tag v0.13.0
+uv add git+https://github.com/recreational-projects/arma3-offline-map-lib --tag v0.15.0
 ```
 
 or with `pip`:
 
 ```shell
-pip install git+https://github.com/recreational-projects/arma3-offline-map-lib@v0.13.0
+pip install git+https://github.com/recreational-projects/arma3-offline-map-lib@v0.15.0
 ```
 
 ## Documentation

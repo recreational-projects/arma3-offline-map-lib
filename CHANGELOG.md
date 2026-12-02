@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project tries to adhere to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [0.15.0] - 2026-12-02
+
+
+### Added
+
+- Vendored complete `msgspec` GeoJSON implementation as `vendored/msgspec_geojson.py`
+
+### Changed
+
+- Update indirect dependency pillow
+
+
 ## [0.14.0] - 2026-10-21
 
 ### Added
@@ -32,6 +44,8 @@ and this project tries to adhere to [Semantic Versioning](https://semver.org/spe
 
 Initial documented release
 
+
+[0.15.0]: https://github.com/recreational-projects/arma3-offline-map-lib/compare/v0.14.0..v0.15.0
 [0.14.0]: https://github.com/recreational-projects/arma3-offline-map-lib/compare/v0.13.0..v0.14.0
 [0.13.0]: https://github.com/recreational-projects/arma3-offline-map-lib/compare/v0.12.0..v0.13.0
 [0.12.0]: https://github.com/recreational-projects/arma3-offline-map-lib/releases/tag/v0.12.0
