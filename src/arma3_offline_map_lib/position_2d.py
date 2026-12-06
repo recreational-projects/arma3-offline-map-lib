@@ -10,7 +10,7 @@ from attrs.validators import instance_of, or_
 if TYPE_CHECKING:
     from collections.abc import Sequence
 
-    from arma3_offline_map_lib.grad_meh import geojson
+    from arma3_offline_map_lib.grad_meh.geojson import Position
 
 
 @define(kw_only=True, frozen=True)
@@ -35,7 +35,7 @@ class Position2D:
         return cls(x=seq[0], y=seq[-1])
 
     @classmethod
-    def from_geojson_position(cls, position: geojson.Position) -> Self:
+    def from_geojson_position(cls, position: Position) -> Self:
         """Construct `Position2D` from GeoJSON-like `Position`
         used by [`gruppe-adler/grad_meh`](https://github.com/gruppe-adler/grad_meh)
         and `arma3_offline_map_lib.grad_meh.geojson,` which uses `y, x` form.

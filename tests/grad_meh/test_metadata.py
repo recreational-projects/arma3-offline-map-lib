@@ -2,7 +2,7 @@
 
 from pathlib import Path
 
-from arma3_offline_map_lib.grad_meh.metadata import Metadata
+from arma3_offline_map_lib.grad_meh import Metadata
 
 
 def test_from_file_happy_path() -> None:

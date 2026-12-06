@@ -4,3 +4,5 @@ from the `msgspec` project, which is not included in the distributed `msgspec` p
 
 See `LICENSE` for license information.
 """
+
+__all__ = ["msgspec_geojson"]
