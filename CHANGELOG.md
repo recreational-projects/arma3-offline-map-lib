@@ -22,7 +22,7 @@ and this project tries to adhere to [Semantic Versioning](https://semver.org/spe
 
 ### Added
 
-- `grad_meh.geojson`: Improve GeoJSON decode error handling 
+- `grad_meh.geojson`: Improve GeoJSON decode error handling
 
 ### Changed
 

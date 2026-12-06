@@ -1,13 +1,8 @@
-"""Provides an interface for Arma 3 object location GeoJSON-like data
-exported by [`gruppe-adler/grad_meh`](https://github.com/gruppe-adler/grad_meh).
-
-Ref: https://github.com/gruppe-adler/grad_meh/blob/master/docs/geojson_spec.md.
-"""
+"""Implments GeoJSON-like classes."""
 
 from __future__ import annotations
 
 import gzip
-import logging
 from typing import TYPE_CHECKING
 
 import msgspec
@@ -34,11 +29,11 @@ class Feature(msgspec.Struct, tag=True):
 
     @classmethod
     def list_from_file(cls, path: Path) -> list[Feature]:
-        """Return a `list` of `Feature`s from a file (`*.geojson.gz`),
+        """Return a `list` of `Feature`s from a gzipped file (`*.gz`),
         as exported by `gruppe-adler/grad_meh`.
 
-        NB: These files are gzipped arrays of GeoJSON-like features,
-        not GeoJSON compliant files containing `FeatureCollection`s.
+        NB: These files contain arrays of `Feature`s.
+        They are not GeoJSON compliant files containing `FeatureCollection`s.
         """
         with gzip.open(path, "rt", encoding="utf-8") as file:
             try:
@@ -59,5 +54,3 @@ class Feature(msgspec.Struct, tag=True):
 type Position = tuple[float, float]
 """Planar position with meter units, used similarly to GeoJSON Position.
 Order is `y, x`, like GeoJSON longitude, latitude."""
-
-_LOGGER = logging.getLogger(__name__)

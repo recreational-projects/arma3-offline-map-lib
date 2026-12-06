@@ -1,6 +1,4 @@
-"""Provides an interface for Arma 3 digital elevation data
-exported by [`gruppe-adler/grad_meh`](https://github.com/gruppe-adler/grad_meh).
-"""
+"""Implements `DEM`."""
 
 from __future__ import annotations
 
@@ -13,9 +11,8 @@ from attrs.validators import gt, instance_of
 from numpy.typing import NDArray
 from PIL import Image, ImageOps
 
+from arma3_offline_map_lib.grad_meh.int_position_2d import IntPosition2D
 from arma3_offline_map_lib.position_2d import Position2D
-
-from .int_position_2d import IntPosition2D
 
 if TYPE_CHECKING:
     from pathlib import Path

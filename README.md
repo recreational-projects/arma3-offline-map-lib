@@ -2,7 +2,7 @@
 
 Code shared between `recreational-projects` Arma 3 mapping projects.
 
-* Handles map data produced by [gruppe-adler/grad_meh](https://github.com/gruppe-adler/grad_meh).
+* Handles GeoJSON-like map data produced by [gruppe-adler/grad_meh](https://github.com/gruppe-adler/grad_meh).
 * Parses mission markers from a `mission.sqm` file
 
 ## Installation
