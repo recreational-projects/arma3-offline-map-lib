@@ -1,4 +1,4 @@
-name: Python 3.x application with uv on Ubuntu
+name: Python 3.x matrix with uv on Windows
 
 on:
   push:
@@ -11,11 +11,11 @@ permissions:
 
 jobs:
   ci:
+    runs-on: windows-latest
     strategy:
       matrix:
-        os: [ ubuntu-latest, windows-latest ]
-        python-version: [ "3.12", "3.13", "3.14", "3.15" ]
-    runs-on: ${{ matrix.os }}
+        python-version: [ "3.12", "3.13", "3.14" ]
+
     steps:
       - name: Checkout repo
         uses: actions/checkout@v7
