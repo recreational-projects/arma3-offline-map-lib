@@ -6,8 +6,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project tries to adhere to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
-## [0.15.0] - 2026-12-02
+## [0.6.0] - 2026-12-10
 
+### Added
+
+- Explicit public API with `__all__`
+- Improve docstrings
+- Improved support for Python 3.15
+
+### Changed
+
+- Replace pre-commit with prek for pre-commit checks
+- Build: require `msgspec` >= 0.22.0, numpy >= 2.5.5 for Python 3.15 support/wheels availability
+
+
+## [0.15.0] - 2026-12-02
 
 ### Added
 
@@ -45,6 +58,7 @@ and this project tries to adhere to [Semantic Versioning](https://semver.org/spe
 Initial documented release
 
 
+[0.16.0]: https://github.com/recreational-projects/arma3-offline-map-lib/compare/v0.15.0..v0.16.0
 [0.15.0]: https://github.com/recreational-projects/arma3-offline-map-lib/compare/v0.14.0..v0.15.0
 [0.14.0]: https://github.com/recreational-projects/arma3-offline-map-lib/compare/v0.13.0..v0.14.0
 [0.13.0]: https://github.com/recreational-projects/arma3-offline-map-lib/compare/v0.12.0..v0.13.0
