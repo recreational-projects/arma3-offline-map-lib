@@ -28,7 +28,7 @@ build-backend = "uv_build"
 dev = [
     "pdoc>=16.0.0",
     "prek>=0.6.0",
-    "pyrefly==1.5.0",
+    "pyrefly==1.5.2",
     "pytest==9.2.0",
     "ruff==0.17.6",
 ]
