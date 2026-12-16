@@ -1,8 +1,10 @@
 name: Build docs website
 
+# Build the documentation for new tags
 on:
-  release:
-    types: [published]
+  push:
+    tags:
+      - '*'
 
 permissions:
   contents: read
