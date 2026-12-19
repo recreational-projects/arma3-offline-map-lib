@@ -29,10 +29,11 @@ class Feature(msgspec.Struct, tag=True):
 
     @classmethod
     def list_from_file(cls, path: Path) -> list[Feature]:
-        """Return a `list` of `Feature`s from a gzipped file (`*.gz`),
+        """Return a `list` of `Feature`s from
+        a gzipped GeoJSON-like file (`*.geojson.gz`),
         as exported by `gruppe-adler/grad_meh`.
 
-        NB: These files contain arrays of `Feature`s.
+        NB: These files contain arrays of GeoJSON-like `Feature`s.
         They are not GeoJSON compliant files containing `FeatureCollection`s.
         """
         with gzip.open(path, "rt", encoding="utf-8") as file:

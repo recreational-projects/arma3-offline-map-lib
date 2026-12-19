@@ -1,4 +1,4 @@
-"""Tests for `DEM` class."""
+"""Tests for `dem` package."""
 
 
 def test_import() -> None:

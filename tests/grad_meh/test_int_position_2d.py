@@ -1,4 +1,4 @@
-"""Tests for `IntPosition2D` class."""
+"""Tests for `int_position_2d` module."""
 
 import pytest
 
