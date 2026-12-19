@@ -1,4 +1,4 @@
-"""Tests for `Metadata` class."""
+"""Tests for `metadata` package."""
 
 from pathlib import Path
 
